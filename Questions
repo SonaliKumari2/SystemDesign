@@ -1,0 +1,50 @@
+## **45 System Design Interview Questions**
+
+1. Design a Distributed Metrics Logging and Aggregation System
+2. Design a Distributed Stream Processing System like Kafka
+3. Design a Key-Value Store
+4. Identify the K Most Shared Articles in Various Time Windows (24 hours, 1 hour, 5 minutes)
+5. Design an API Rate Limiter
+6. Design a System to Collect Performance Metrics from Thousands of Servers
+7. Design Google Calendar
+8. Design a Distributed Queue like RabbitMQ
+9. Design Google Analytics – User Analytics Dashboard and Pipeline
+10. Design a System for Sorting Large Data Sets
+11. Design Top K Elements: App Store Rankings, Amazon Bestsellers, etc.
+12. Design Dropbox or Google Drive
+13. Design a Job Scheduler
+14. Design a Notification Service at Scale
+15. Design a Surge Pricing System (Uber – Stream Processing, etc.)
+16. Design Netflix: Limit the Number of Screens Each User Can Watch
+17. Design an ETA Service and Location Sharing Between Driver and Rider
+18. Design a Hotel Booking System: Room Availability, Reservation, Booking
+19. Design an A/B Testing System (like Optimizely)
+20. Design a Price Alert System for Amazon (or for Stock Prices)
+21. Design an IoC/Dependency Injection Framework
+22. Design a Credit Card Processing System
+23. Count Facebook Likes, Especially for High-Profile Users
+24. Design a Control Plane for a Distributed Database
+25. Design a User Login and Authentication System for a Website
+26. Develop a Weather Application
+27. Create a Document Management System like Wikipedia, Notion, or Google Docs
+28. Build a Marketplace Feature for Facebook
+29. Design a System to Monitor the Health of a Cluster
+30. Find a Rider for Uber or Uber Eats
+31. Design a Distributed Tracing System
+32. Design the Backend for an App to Distribute 6 Million Free Burgers in One Hour
+33. Design a File Downloader Library
+34. Design a System to View Latest Stock Prices Worldwide
+35. Develop a Photo Sharing Platform like Flickr or Google Photos
+36. Design an On-Call Escalation System
+37. Design and Implement a Wire Transfer API
+38. Design a Live Comments Feature for Facebook
+39. Design a Feature to Show the Number of Users Viewing a Page
+40. Design a Facebook Likes Feature with Live Updates
+41. Create a System to Migrate Large Data to Google Cloud
+42. Design a Distributed Botnet
+43. Create a Distributed File Transfer System like BitTorrent
+44. Design a Parts Compatibility Feature for an eCommerce Site
+45. Develop an Ads Management and Display System for a Social Feed
+
+(not redundant)
+
