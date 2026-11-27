@@ -1,0 +1,25 @@
+Design a Distributed Metrics Logging and Aggregation System
+
+How would you build a system that collects millions of measurements from different servers, stores them
+efficiently, and allows users to see aggregated statistics in real time?
+(For example:-) Prometheus, Grafana
+
+The fundamental difference is:
+
+-> Distributed Logging Platform
+   Collects and store individual events describing what happened in a system.
+   (For example :-) Splunk , Grafana Loki , Logstash
+   
+-> Distributed Metrics System
+   Collects and aggregates numerical measurements describing how a system is performing.
+   (For example :-) Prometheus with Grafana Mimir 
+
+1
+Requirements
+
+1) Be able to handle high volumes of data originating from many different application servers and
+   catalog it for future insights.
+2) Time Series / Windowed Data
+3) Text Logs
+4) Structured/Enrichable Data
+5) Unstructured Data
